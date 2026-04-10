@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Doraemon Movies Collection</title>
+
+<style>
+/* ===== GOOGLE FONTS SMALL CAPS STYLE ===== */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  font-variant: small-caps;
+  transition: 0.4s ease;
+}
+
+/* ===== CUSTOM CURSOR ===== */
+body, * {
+  cursor: url('https://cur.cursors-4u.net/cursors/cur-2/cur119.cur'), auto !important;
+}
+
+/* ===== THEME COLORS ===== */
+:root {
+  --bg: #d6eaff;
+  --text: #003366;
+  --card: #ffffffa8;
+}
+
+body.dark {
+  --bg: #0d0d0d;
+  --text: #ffffff;
+  --card: #1a1a1acc;
+}
+
+body.light {
+  --bg: #ffffff;
+  --text: #000000;
+  --card: #eaeaea;
+}
+
+/* ===== ANIMATED BACKGROUND ===== */
+body {
+  background: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+.animated-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, #6bb3ff40, transparent);
+  animation: move 8s infinite linear;
+  z-index: -1;
+}
+
+@keyframes move {
+  0% { transform: translate(-20%, -20%); }
+  50% { transform: translate(20%, 20%); }
+  100% { transform: translate(-20%, -20%); }
+}
+
+/* ===== HEADER ===== */
+header {
+  text-align: center;
+  padding: 20px 10px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* ===== THEME SWITCHER ===== */
+.theme-box {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+.theme-btn {
+  padding: 8px 15px;
+  border-radius: 8px;
+  border: none;
+  font-weight: bold;
+  background: var(--card);
+  color: var(--text);
+  cursor: pointer;
+}
+
+/* ===== SEARCH ===== */
+.search-box {
+  text-align: center;
+  margin: 15px;
+}
+.search-input {
+  width: 70%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid var(--text);
+  font-size: 16px;
+  background: var(--card);
+  color: var(--text);
+}
+
+/* ===== MOVIE CARDS ===== */
+.movies {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+  gap: 15px;
+  padding: 20px;
+}
+
+.movie {
+  background: var(--card);
+  padding: 15px;
+  border-radius: 14px;
+  font-size: 18px;
+  font-weight: bold;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.movie:hover {
+  transform: scale(1.04);
+  background: var(--text);
+  color: var(--bg);
+}
+</style>
+</head>
+
+<body>
+
+<div class="animated-bg"></div>
+
+<header>Doraemon Movies Collection (Hindi)</header>
+
+<!-- ===== THEME SWITCHER ===== -->
+<div class="theme-box">
+  <button class="theme-btn" onclick="setTheme('dark')">Dark Mode</button>
+  <button class="theme-btn" onclick="setTheme('light')">Light Mode</button>
+  <button class="theme-btn" onclick="setTheme('blue')">Blue Mode</button>
+</div>
+
+<!-- ===== SEARCH BAR ===== -->
+<div class="search-box">
+  <input class="search-input" id="search" onkeyup="searchMovie()" placeholder="Search Movies..." />
+</div>
+
+<!-- ===== MOVIE LIST ===== -->
+<div class="movies" id="movieList">
+
+<div class="movie"><a href="https://www.facebook.com/61580067457615/videos/4174024529537347/" target="_blank">Nobita and the Steel Troops</a></div>
+
+<div class="movie"><a href="https://www.facebook.com/61573309018522/videos/1300147187888646/" target="_blank">Nobita and the Haunts of Evil</a></div>
+
+<div class="movie"><a href="https://www.facebook.com/61565214230217/videos/534489982327472/" target="_blank">Chronicle of the Moon Exploration</a></div>
+
+<div class="movie"><a href="https://www.facebook.com/DoraemonHDtv840/videos/736941015739928/" target="_blank">New Record of Nobita's Spaceblazer</a></div>
+
+<div class="movie"><a href="https://www.facebook.com/doraemon0011/videos/627570348902798/" target="_blank">Dorabian Nights</a></div>
+
+<div class="movie"><a href="https://www.facebook.com/61577153948171/videos/729173919474506/" target="_blank">Galaxy Super Express</a></div>
+
+<div class="movie"><a href="https://www.facebook.com/61577153948171/videos/2674771316236339/" target="_blank">Nobita's New Dinosaur</a></div>
+
+<div class="movie"><a href="https://www.facebook.com/61577153948171/videos/1571503420634111/" target="_blank">Nobita's Great Adventure in the South Seas</a></div>
+
+<div class="movie"><a href="https://www.facebook.com/61577153948171/videos/1761424868147748/" target="_blank">Nobita's Earth Symphony</a></div>
+
+<div class="movie"><a href="https://www.facebook.com/61577153948171/videos/1064192435665227/" target="_blank">Nobita's Great Battle of the Mermaid King</a></div>
+
+<div class="movie"><a href="https://www.facebook.com/61577153948171/videos/1241540770267693/" target="_blank">Nobita's Sky Utopia</a></div>
+
+<div class="movie"><a href="https://www.facebook.com/61577153948171/videos/1035493972116884/" target="_blank">Nobita and the Island of Miracles</a></div>
+
+<div class="movie"><a href="https://www.facebook.com/61577153948171/videos/1909671849767675/" target="_blank">Great Adventure in Antarctic Kachi Kochi</a></div>
+
+<div class="movie"><a href="https://www.facebook.com/61577153948171/videos/1252298103196736/" target="_blank">Stand By Me Doraemon 2</a></div>
+
+<div class="movie"><a href="https://www.facebook.com/100086638368396/videos/495440305832502/" target="_blank">Stand By Me Doraemon</a></div>
+
+<div class="movie"><a href="https://www.facebook.com/doraemonp005/videos/224546240308191/" target="_blank">Three Magical Swordsmen</a></div>
+
+<div class="movie"><a href="https://www.facebook.com/batmanonmission/videos/974448341397657/" target="_blank">Parallel Visit to The West (1988)</a></div>
+
+<div class="movie"><a href="https://www.facebook.com/groups/817065462440501/posts/1731879160959122/" target="_blank">Nobita & The Winds of Wizards</a></div>
+
+<div class="movie"><a href="https://www.facebook.com/61564864052313/videos/508927871734711/" target="_blank">Castle of the Undersea Devil</a></div>
+
+<div class="movie"><a href="https://www.facebook.com/61564864052313/videos/2619545608217048/" target="_blank">Nobita & Spiral City (1997)</a></div>
+
+<div class="movie"><a href="https://www.facebook.com/61564864052313/videos/1244859783615762/" target="_blank">Nobita Drifts in the Universe</a></div>
+
+<div class="movie"><a href="https://www.facebook.com/61564864052313/videos/1444054806299824/" target="_blank">Nobita's Diary on Creation of World</a></div>
+
+<div class="movie"><a href="https://www.facebook.com/61561680595714/videos/1844568982713199/" target="_blank">Space Heroes</a></div>
+
+<div class="movie"><a href="https://www.facebook.com/61564864052313/videos/1535316617073184/" target="_blank">Little Stars War</a></div>
+
+<div class="movie"><a href="https://www.facebook.com/Pkcartoon9667/videos/2342607332788623/" target="_blank">Treasure Island</a></div>
+
+<div class="movie"><a href="https://www.facebook.com/61564864052313/videos/2717848761728775/" target="_blank">Nobita & The Tin Labyrinth</a></div>
+
+<div class="movie"><a href="https://www.facebook.com/100086638368396/videos/1178906429700048/" target="_blank">Nobita and Birth of Japan (1989)</a></div>
+
+<div class="movie"><a href="https://www.facebook.com/Pkcartoon9667/videos/649133847583730/" target="_blank">Nobita in Ichi Mera Dost</a></div>
+
+<div class="movie"><a href="https://www.facebook.com/61561363842712/videos/700263102339585/" target="_blank">Legendary King of The Sun</a></div>
+
+</div>
+
+<!-- ===== JAVASCRIPT ===== -->
+<script>
+function searchMovie() {
+  let input = document.getElementById("search").value.toLowerCase();
+  let movies = document.querySelectorAll(".movie");
+
+  movies.forEach(movie => {
+    movie.style.display = movie.innerText.toLowerCase().includes(input)
+      ? "block"
+      : "none";
+  });
+}
+
+function setTheme(mode) {
+  document.body.classList.remove("dark", "light");
+
+  if (mode === "dark") document.body.classList.add("dark");
+  if (mode === "light") document.body.classList.add("light");
+  if (mode === "blue") document.body.className = "";
+}
+</script>
+
+</body>
+</html>
